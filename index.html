@@ -1,49 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Skand Gupta | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skand Gupta | Portfolio</title>
+<meta name="description" content="Skand Gupta: software engineer building tested, deployed web apps and data pipelines in Python, SQL and TypeScript/React.">
+<meta name="theme-color" content="#07070a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <h1>Skand Gupta</h1>
-    <p>Machine Learning • Data Engineering • Analytics • Backend Systems</p>
+<!-- custom cursor: script.js turns it on only for mouse users -->
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 
-    <div class="links">
-        <a href="mailto:gupta.skend@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/skand-gupta-007/">LinkedIn</a>
-        <a href="projects.html">Projects</a>
-        <a href="cv.html">CV</a>
-    </div>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">SG<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-small" href="cv.html">CV</a>
+  </div>
 </header>
 
-<section class="about">
-    <h2>About Me</h2>
-    <p>
-        Versatile engineer with experience across machine learning, AI systems, backend development,
-        data engineering, and DevOps automation. Skilled in building reliable pipelines, integrating ML models,
-        developing Python services, optimizing deployments, and analyzing complex datasets.
-    </p>
-</section>
+<main id="top">
 
-<section class="skills">
-    <h2>Skills</h2>
+  <section class="hero">
+    <div class="hero-light" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="eyebrow reveal">Skand Gupta · Software Engineer · Germany</p>
+      <h1 class="reveal">Building data-driven apps, <em>end to end.</em></h1>
+      <p class="lede reveal">I build tested, deployed web applications and data pipelines in Python, SQL and TypeScript/React. Currently completing an M.Sc. in Data and Knowledge Engineering at OVGU Magdeburg.</p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="#projects">See my work</a>
+        <a class="btn btn-ghost" href="mailto:gupta.skend@gmail.com">Get in touch</a>
+      </div>
+      <div class="stats reveal">
+        <div><strong>2</strong><span>full-stack apps live</span></div>
+        <div><strong>67</strong><span>automated tests in Cooky</span></div>
+        <div><strong>5</strong><span>roles in industry &amp; research</span></div>
+      </div>
+    </div>
+  </section>
 
-    <ul>
-        <li><strong>Machine Learning & AI:</strong> TensorFlow, Scikit-learn, Feature Engineering, Model Evaluation</li>
-        <li><strong>Data Engineering:</strong> ETL/ELT, Data Pipelines, Data Modeling, Workflow Automation</li>
-        <li><strong>Backend Engineering:</strong> Python Services, APIs, System Design Basics</li>
-        <li><strong>DevOps & Cloud:</strong> Docker, Git, Linux, AWS, CI/CD</li>
-        <li><strong>Programming:</strong> Python, SQL, C++, Bash/Shell</li>
-    </ul>
-</section>
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I've built and shipped.</h2>
+      </div>
 
-<footer>
-    <p>© 2026 Skand Gupta</p>
+      <div class="grid">
+        <article class="card card-wide reveal">
+          <div class="card-top">
+            <h3>Cooky</h3>
+            <span class="tag">Jul – Oct 2026</span>
+          </div>
+          <p class="card-sub">Kitchen inventory and recipe recommender</p>
+          <p>Tracks kitchen stock with expiry dates and ranks recipes by missing ingredients, expiring items and diet. FastAPI backend with JWT-protected owner endpoints, Spoonacular API integration and a Gemini chat assistant grounded in live inventory data, with per-visitor rate limits.</p>
+          <ul class="chips">
+            <li>FastAPI</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>pytest</li><li>Vitest</li><li>GitHub Actions</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Live site ↗</a>
+            <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card card-wide reveal">
+          <div class="card-top">
+            <h3>CurtainCall</h3>
+            <span class="tag">Mar – Jun 2026</span>
+          </div>
+          <p class="card-sub">Film, series and anime tracker</p>
+          <p>One library for films, series and anime, built on the TMDB REST and AniList GraphQL APIs with metadata cached in PostgreSQL. A CSV import pipeline matches titles with normalisation, year tolerance and fuzzy matching, and routes ambiguous cases to manual review.</p>
+          <ul class="chips">
+            <li>Django</li><li>HTMX</li><li>PostgreSQL</li><li>REST</li><li>GraphQL</li><li>pytest</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">Live site ↗</a>
+            <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <h3>B+ Tree Compression</h3>
+            <span class="tag">M.Sc. project</span>
+          </div>
+          <p>Implemented Delta, RLE and LZ4 compression for B+ tree nodes and measured storage savings against lookup latency.</p>
+          <ul class="chips"><li>C++</li><li>Data structures</li><li>Benchmarking</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <h3>OTT Platform Analysis</h3>
+            <span class="tag">IBM Hack Challenge</span>
+          </div>
+          <p>Analytics web platform with data pipelines and interactive dashboards for streaming-platform data.</p>
+          <ul class="chips"><li>JavaScript</li><li>HTML/CSS</li><li>Dashboards</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I've worked.</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when">Oct 2025 – Jan 2026</span>
+          <div>
+            <h3>Research Assistant</h3>
+            <p class="where">Universitätsklinikum Schleswig-Holstein, Kiel</p>
+            <p>Data-processing workflows and GUI-integrated scripts for research pipelines, built from researchers' requirements.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">Sep – Oct 2024</span>
+          <div>
+            <h3>Graduate Tutor</h3>
+            <p class="where">Otto-von-Guericke-Universität Magdeburg</p>
+            <p>Programming tutorials and learning materials on algorithms and software engineering.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">Aug 2022 – Sep 2023</span>
+          <div>
+            <h3>Graduate Engineer Trainee</h3>
+            <p class="where">HCL Technologies, Greater Noida</p>
+            <p>Automation scripts and backend components in Python and Shell; logging and monitoring workflows.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">Dec 2021 – Jul 2022</span>
+          <div>
+            <h3>Product Solutions Engineer Intern</h3>
+            <p class="where">Juspay Technologies, Bangalore</p>
+            <p>Debugged merchant API integrations with Postman, logs and SQL; shipped fixes through pull requests with code review.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">Jun – Nov 2021</span>
+          <div>
+            <h3>DevOps Intern</h3>
+            <p class="where">Tata Consultancy Services, Hyderabad</p>
+            <p>CI/CD workflows, automated deployment pipelines and repository maintenance.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with.</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card reveal">
+          <h3>Languages</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>TypeScript</li><li>JavaScript</li><li>Bash</li><li>C++</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Web &amp; APIs</h3>
+          <ul class="chips"><li>FastAPI</li><li>Django</li><li>React</li><li>HTMX</li><li>REST</li><li>GraphQL</li><li>JWT</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Engineering &amp; Data</h3>
+          <ul class="chips"><li>Git</li><li>GitHub Actions</li><li>pytest</li><li>Postman</li><li>Linux</li><li>Pandas</li><li>PostgreSQL</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="card contact reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's <em>talk.</em></h2>
+        <p class="lede">Open to full-time roles in software, data engineering and QA across Germany.</p>
+        <div class="hero-cta">
+          <a class="btn" href="mailto:gupta.skend@gmail.com">gupta.skend@gmail.com</a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/skand-gupta-007" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">© 2026 Skand Gupta</div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
