@@ -19,184 +19,270 @@
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top">SG<span>.</span></a>
+    <a class="brand" href="#top"><span class="brand-mark">SG</span>Skand Gupta</a>
     <nav class="nav-links">
+      <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+      <a href="cv.html">CV</a>
     </nav>
-    <a class="btn btn-small" href="cv.html">CV</a>
+    <a class="btn btn-primary btn-small" href="#contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7.175q.125 0 .263-.038t.262-.112L19.6 8.250q.2-.125.3-.312t.1-.413q0-.5-.425-.75T18.7 6.8L12 11L5.3 6.8q-.45-.275-.875-.012T4 7.525q0 .25.1.438t.3.287l7.075 4.425q.125.075.263.113t.262.037"/></svg>
+      Get in touch
+    </a>
   </div>
 </header>
 
 <main id="top">
 
-  <section class="hero">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="hero-wall" aria-hidden="true"><div class="wall-grid" id="wallGrid"></div></div>
     <div class="hero-light" aria-hidden="true"></div>
+
     <div class="wrap hero-in">
-      <p class="eyebrow reveal">Skand Gupta · Software Engineer · Germany</p>
-      <h1 class="reveal">Building data-driven apps, <em>end to end.</em></h1>
-      <p class="lede reveal">I build tested, deployed web applications and data pipelines in Python, SQL and TypeScript/React. Currently completing an M.Sc. in Data and Knowledge Engineering at OVGU Magdeburg.</p>
-      <div class="hero-cta reveal">
-        <a class="btn" href="#projects">See my work</a>
-        <a class="btn btn-ghost" href="mailto:gupta.skend@gmail.com">Get in touch</a>
+      <div class="hero-copy">
+        <a class="chip-badge" href="#contact"><b>Open to work</b><span>Full-time roles in software, data &amp; QA across Germany</span></a>
+        <h1>Data in.<br><em>Apps out.</em></h1>
+        <p class="lede">I build tested, deployed web applications and data pipelines in Python, SQL and TypeScript/React, from the database to the interface.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#projects">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 15.2V5q0-.425.288-.712T12 4t.713.288T13 5v10.2l3.9-3.9q.275-.275.7-.275t.7.275t.275.7t-.275.7l-5.6 5.6q-.15.15-.325.213T12 18.6t-.375-.062t-.325-.213l-5.6-5.6q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275z"/></svg>
+            See my projects
+          </a>
+          <a class="btn" href="cv.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 18h8v-2H8zm0-4h8v-2H8zm-2 8q-.825 0-1.412-.587T4 20V4q0-.825.588-1.412T6 2h8l6 6v12q0 .825-.587 1.413T18 22zm7-13h5l-5-5z"/></svg>
+            View my CV
+          </a>
+        </div>
+        <p class="hero-meta">M.Sc. Data &amp; Knowledge Engineering · OVGU Magdeburg · <a href="https://github.com/Skand007" target="_blank" rel="noopener">Code on GitHub</a></p>
       </div>
-      <div class="stats reveal">
-        <div><strong>2</strong><span>full-stack apps live</span></div>
-        <div><strong>67</strong><span>automated tests in Cooky</span></div>
-        <div><strong>5</strong><span>roles in industry &amp; research</span></div>
+
+      <!-- the "player": shows one project at a time, like a song -->
+      <div class="hero-side">
+        <div class="player" id="player">
+          <p class="player-from">Showing from <b>Featured projects</b></p>
+          <div class="player-art" id="playerArt">
+            <span class="art-letter" id="artLetter">C</span>
+            <span class="art-label" id="artLabel">Full-stack · Live</span>
+          </div>
+          <div class="player-meta">
+            <div>
+              <p class="player-title" id="playerTitle">Cooky</p>
+              <p class="player-sub" id="playerSub">Kitchen inventory &amp; recipe recommender</p>
+            </div>
+            <a class="round-btn" id="playerLink" href="https://cooky-beta.vercel.app" target="_blank" rel="noopener" aria-label="Open project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 21q-.825 0-1.412-.587T3 19V5q0-.825.588-1.412T5 3h6q.425 0 .713.288T12 4t-.288.713T11 5H5v14h14v-6q0-.425.288-.712T20 12t.713.288T21 13v6q0 .825-.587 1.413T19 21zM19 6.4L10.4 15q-.275.275-.7.275T9 15t-.275-.7t.275-.7L17.6 5H15q-.425 0-.712-.288T14 4t.288-.712T15 3h5q.425 0 .713.288T21 4v5q0 .425-.288.713T20 10t-.712-.288T19 9z"/></svg>
+            </a>
+          </div>
+          <div class="player-seek">
+            <div class="track"><div class="fill" id="playerFill"></div></div>
+            <div class="times"><span id="playerStack">FastAPI · React · PostgreSQL</span></div>
+          </div>
+          <div class="player-ctl">
+            <button type="button" id="prevBtn" aria-label="Previous project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m19.95 16.975l-6.2-4.15q-.225-.15-.337-.362T13.3 12t.113-.462t.337-.363l6.2-4.15q.125-.1.275-.125t.275-.025q.4 0 .7.275t.3.725v8.25q0 .45-.3.725t-.7.275q-.125 0-.275-.025t-.275-.125m-10 0l-6.2-4.15q-.225-.15-.337-.362T3.3 12t.113-.462t.337-.363l6.2-4.15q.125-.1.275-.125t.275-.025q.4 0 .7.275t.3.725v8.25q0 .45-.3.725t-.7.275q-.125 0-.275-.025t-.275-.125"/></svg>
+            </button>
+            <button type="button" class="play-btn" id="playBtn" aria-label="Pause">
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16 19q-.825 0-1.412-.587T14 17V7q0-.825.588-1.412T16 5t1.413.588T18 7v10q0 .825-.587 1.413T16 19m-8 0q-.825 0-1.412-.587T6 17V7q0-.825.588-1.412T8 5t1.413.588T10 7v10q0 .825-.587 1.413T8 19"/></svg>
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 17.175V6.825q0-.425.3-.713t.7-.287q.125 0 .263.037t.262.113l8.15 5.175q.225.15.338.375t.112.475t-.112.475t-.338.375l-8.15 5.175q-.125.075-.262.113T9 18.175q-.4 0-.7-.288t-.3-.712"/></svg>
+            </button>
+            <button type="button" id="nextBtn" aria-label="Next project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2.5 16.125v-8.25q0-.45.3-.725t.7-.275q.125 0 .275.025t.275.125l6.2 4.15q.225.15.338.363T10.7 12t-.112.463t-.338.362l-6.2 4.150q-.125.1-.275.125t-.275.025q-.4 0-.7-.275t-.3-.725m10 0v-8.25q0-.45.3-.725t.7-.275q.125 0 .275.025t.275.125l6.2 4.15q.225.15.338.363T20.7 12t-.112.463t-.338.362l-6.2 4.15q-.125.1-.275.125t-.275.025q-.4 0-.7-.275t-.3-.725"/></svg>
+            </button>
+          </div>
+          <div class="player-dock">
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+          </div>
+        </div>
+        <p class="player-note">The page takes its colours from each project. Try the next one.</p>
       </div>
     </div>
   </section>
 
+  <!-- ================= STACK STRIP ================= -->
+  <div class="strip">
+    <ul class="wrap">
+      <li><b>Python</b> &amp; SQL</li>
+      <li><b>FastAPI</b> · Django</li>
+      <li><b>React</b> · TypeScript</li>
+      <li><b>PostgreSQL</b></li>
+      <li><b>GitHub Actions</b> CI</li>
+    </ul>
+  </div>
+
+  <!-- ================= ABOUT (karaoke lines) ================= -->
+  <section class="section" id="about">
+    <div class="wrap chapter">
+      <p class="karaoke" id="karaoke">
+        <span class="kl">Python and SQL at the core,</span>
+        <span class="kl">APIs behind a React front end,</span>
+        <span class="kl">tests in CI before it ships,</span>
+        <span class="kl">and live for anyone to click.</span>
+      </p>
+      <div class="chapter-copy reveal">
+        <p class="eyebrow">About</p>
+        <h2>Software that ships.</h2>
+        <p>I'm a software engineer finishing an M.Sc. in Data and Knowledge Engineering at OVGU Magdeburg. Before that I worked in DevOps, backend automation and API integration at TCS, Juspay and HCL, and most recently built research data workflows at UKSH Kiel.</p>
+        <ul class="pills"><li>Germany</li><li>English C2</li><li>German A2</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS (gallery) ================= -->
   <section class="section" id="projects">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Projects</p>
-        <h2>Things I've built and shipped.</h2>
+        <h2>Built, tested, <em>deployed.</em></h2>
+        <p class="lede">Each one runs in production with tests in CI. Scroll sideways for more.</p>
       </div>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure class="shot reveal" style="--a:#3f8f4e; --b:#d9a441;">
+        <div class="screen">
+          <div class="screen-bar"><i></i><i></i><i></i><span>cooky-beta.vercel.app</span></div>
+          <div class="screen-body">
+            <span class="screen-letter">C</span>
+            <p class="screen-name">Cooky</p>
+            <ul class="chips"><li>FastAPI</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>JWT</li></ul>
+            <p class="screen-stat"><b>67</b> automated tests · pytest + Vitest</p>
+          </div>
+        </div>
+        <figcaption>
+          <b>Cooky</b>
+          <span>Kitchen stock with expiry dates, recipes ranked by what you have, Spoonacular API and a Gemini assistant.</span>
+          <span class="links"><a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a></span>
+        </figcaption>
+      </figure>
 
-      <div class="grid">
-        <article class="card card-wide reveal">
-          <div class="card-top">
-            <h3>Cooky</h3>
-            <span class="tag">Jul – Oct 2026</span>
+      <figure class="shot reveal" style="--a:#a3243b; --b:#e0a43a;">
+        <div class="screen">
+          <div class="screen-bar"><i></i><i></i><i></i><span>curtaincall.onrender.com</span></div>
+          <div class="screen-body">
+            <span class="screen-letter">C</span>
+            <p class="screen-name">CurtainCall</p>
+            <ul class="chips"><li>Django</li><li>HTMX</li><li>PostgreSQL</li><li>REST</li><li>GraphQL</li></ul>
+            <p class="screen-stat"><b>TMDB</b> + <b>AniList</b> APIs</p>
           </div>
-          <p class="card-sub">Kitchen inventory and recipe recommender</p>
-          <p>Tracks kitchen stock with expiry dates and ranks recipes by missing ingredients, expiring items and diet. FastAPI backend with JWT-protected owner endpoints, Spoonacular API integration and a Gemini chat assistant grounded in live inventory data, with per-visitor rate limits.</p>
-          <ul class="chips">
-            <li>FastAPI</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>pytest</li><li>Vitest</li><li>GitHub Actions</li>
-          </ul>
-          <div class="card-links">
-            <a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Live site ↗</a>
-            <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
+        </div>
+        <figcaption>
+          <b>CurtainCall</b>
+          <span>One library for films, series and anime, with a fuzzy-matching CSV import that routes unclear titles to review.</span>
+          <span class="links"><a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a></span>
+        </figcaption>
+      </figure>
 
-        <article class="card card-wide reveal">
-          <div class="card-top">
-            <h3>CurtainCall</h3>
-            <span class="tag">Mar – Jun 2026</span>
+      <figure class="shot reveal" style="--a:#2d4fb3; --b:#7b5cff;">
+        <div class="screen">
+          <div class="screen-bar"><i></i><i></i><i></i><span>msc-project / b-plus-tree</span></div>
+          <div class="screen-body">
+            <span class="screen-letter">B+</span>
+            <p class="screen-name">B+ Tree Compression</p>
+            <ul class="chips"><li>C++</li><li>Delta</li><li>RLE</li><li>LZ4</li></ul>
+            <p class="screen-stat"><b>Storage</b> vs <b>lookup latency</b></p>
           </div>
-          <p class="card-sub">Film, series and anime tracker</p>
-          <p>One library for films, series and anime, built on the TMDB REST and AniList GraphQL APIs with metadata cached in PostgreSQL. A CSV import pipeline matches titles with normalisation, year tolerance and fuzzy matching, and routes ambiguous cases to manual review.</p>
-          <ul class="chips">
-            <li>Django</li><li>HTMX</li><li>PostgreSQL</li><li>REST</li><li>GraphQL</li><li>pytest</li>
-          </ul>
-          <div class="card-links">
-            <a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">Live site ↗</a>
-            <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
+        </div>
+        <figcaption>
+          <b>B+ Tree Compression</b>
+          <span>M.Sc. project: Delta, RLE and LZ4 compression for B+ tree nodes, benchmarked for space and speed.</span>
+        </figcaption>
+      </figure>
 
-        <article class="card reveal">
-          <div class="card-top">
-            <h3>B+ Tree Compression</h3>
-            <span class="tag">M.Sc. project</span>
+      <figure class="shot reveal" style="--a:#7a2f9e; --b:#ff3d81;">
+        <div class="screen">
+          <div class="screen-bar"><i></i><i></i><i></i><span>ibm-hack / ott-analysis</span></div>
+          <div class="screen-body">
+            <span class="screen-letter">O</span>
+            <p class="screen-name">OTT Platform Analysis</p>
+            <ul class="chips"><li>JavaScript</li><li>HTML/CSS</li><li>Dashboards</li></ul>
+            <p class="screen-stat"><b>IBM</b> Hack Challenge</p>
           </div>
-          <p>Implemented Delta, RLE and LZ4 compression for B+ tree nodes and measured storage savings against lookup latency.</p>
-          <ul class="chips"><li>C++</li><li>Data structures</li><li>Benchmarking</li></ul>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-top">
-            <h3>OTT Platform Analysis</h3>
-            <span class="tag">IBM Hack Challenge</span>
-          </div>
-          <p>Analytics web platform with data pipelines and interactive dashboards for streaming-platform data.</p>
-          <ul class="chips"><li>JavaScript</li><li>HTML/CSS</li><li>Dashboards</li></ul>
-        </article>
-      </div>
+        </div>
+        <figcaption>
+          <b>OTT Platform Analysis</b>
+          <span>Analytics web platform with data pipelines and interactive dashboards for streaming data.</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="section" id="experience">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Experience</p>
-        <h2>Where I've worked.</h2>
-      </div>
-
-      <ol class="timeline">
-        <li class="reveal">
-          <span class="when">Oct 2025 – Jan 2026</span>
-          <div>
-            <h3>Research Assistant</h3>
-            <p class="where">Universitätsklinikum Schleswig-Holstein, Kiel</p>
-            <p>Data-processing workflows and GUI-integrated scripts for research pipelines, built from researchers' requirements.</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when">Sep – Oct 2024</span>
-          <div>
-            <h3>Graduate Tutor</h3>
-            <p class="where">Otto-von-Guericke-Universität Magdeburg</p>
-            <p>Programming tutorials and learning materials on algorithms and software engineering.</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when">Aug 2022 – Sep 2023</span>
-          <div>
-            <h3>Graduate Engineer Trainee</h3>
-            <p class="where">HCL Technologies, Greater Noida</p>
-            <p>Automation scripts and backend components in Python and Shell; logging and monitoring workflows.</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when">Dec 2021 – Jul 2022</span>
-          <div>
-            <h3>Product Solutions Engineer Intern</h3>
-            <p class="where">Juspay Technologies, Bangalore</p>
-            <p>Debugged merchant API integrations with Postman, logs and SQL; shipped fixes through pull requests with code review.</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when">Jun – Nov 2021</span>
-          <div>
-            <h3>DevOps Intern</h3>
-            <p class="where">Tata Consultancy Services, Hyderabad</p>
-            <p>CI/CD workflows, automated deployment pipelines and repository maintenance.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section" id="skills">
+  <!-- ================= SKILLS (feature chips) ================= -->
+  <section class="section section-tight" id="skills">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Skills</p>
         <h2>What I work with.</h2>
       </div>
-      <div class="grid grid-3">
-        <div class="card reveal">
-          <h3>Languages</h3>
-          <ul class="chips"><li>Python</li><li>SQL</li><li>TypeScript</li><li>JavaScript</li><li>Bash</li><li>C++</li></ul>
-        </div>
-        <div class="card reveal">
-          <h3>Web &amp; APIs</h3>
-          <ul class="chips"><li>FastAPI</li><li>Django</li><li>React</li><li>HTMX</li><li>REST</li><li>GraphQL</li><li>JWT</li></ul>
-        </div>
-        <div class="card reveal">
-          <h3>Engineering &amp; Data</h3>
-          <ul class="chips"><li>Git</li><li>GitHub Actions</li><li>pytest</li><li>Postman</li><li>Linux</li><li>Pandas</li><li>PostgreSQL</li></ul>
-        </div>
+      <ul class="feature-chips reveal">
+        <li><b>Python</b> Pandas, NumPy</li>
+        <li><b>SQL</b> PostgreSQL, MySQL</li>
+        <li><b>TypeScript</b> &amp; JavaScript</li>
+        <li><b>FastAPI</b> &amp; Django</li>
+        <li><b>React</b> &amp; HTMX</li>
+        <li><b>REST</b> &amp; GraphQL APIs</li>
+        <li><b>JWT</b> authentication</li>
+        <li><b>pytest</b> &amp; Vitest</li>
+        <li><b>Postman</b> API testing</li>
+        <li><b>GitHub Actions</b> CI/CD</li>
+        <li><b>Git</b> branches &amp; pull requests</li>
+        <li><b>Linux</b> &amp; Bash</li>
+        <li><b>Data-quality</b> checks</li>
+        <li><b>C++</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE (accordion, like the FAQ) ================= -->
+  <section class="section" id="experience">
+    <div class="wrap narrow">
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I've worked.</h2>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary><span>Research Assistant · <i>UKSH Kiel</i></span><small>Oct 2025 – Jan 2026</small></summary>
+          <p>Built data-processing workflows and GUI-integrated scripts for research pipelines, turning researchers' requirements into reproducible, documented software.</p>
+        </details>
+        <details>
+          <summary><span>Graduate Tutor · <i>OVGU Magdeburg</i></span><small>Sep – Oct 2024</small></summary>
+          <p>Taught programming tutorials and prepared learning materials on algorithms and software engineering.</p>
+        </details>
+        <details>
+          <summary><span>Graduate Engineer Trainee · <i>HCL Technologies</i></span><small>Aug 2022 – Sep 2023</small></summary>
+          <p>Built automation scripts and backend components in Python and Shell, and set up logging and monitoring workflows, with all changes managed in Git.</p>
+        </details>
+        <details>
+          <summary><span>Product Solutions Engineer Intern · <i>Juspay</i></span><small>Dec 2021 – Jul 2022</small></summary>
+          <p>Debugged merchant API integrations during onboarding with Postman, log analysis and SQL, and shipped fixes through pull requests with code review.</p>
+        </details>
+        <details>
+          <summary><span>DevOps Intern · <i>Tata Consultancy Services</i></span><small>Jun – Nov 2021</small></summary>
+          <p>Developed CI/CD workflows and automated deployment pipelines, and maintained repositories and documentation for cross-functional teams.</p>
+        </details>
+        <details>
+          <summary><span>Education · <i>M.Sc. OVGU, B.Tech. SKIT Jaipur</i></span><small>2018 – present</small></summary>
+          <p>M.Sc. Data and Knowledge Engineering, Otto-von-Guericke-Universität Magdeburg (Oct 2023 – present). B.Tech. Information Technology, Swami Keshwanand Institute of Technology, Jaipur (2018 – 2022).</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contact">
-    <div class="wrap">
-      <div class="card contact reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's <em>talk.</em></h2>
-        <p class="lede">Open to full-time roles in software, data engineering and QA across Germany.</p>
-        <div class="hero-cta">
-          <a class="btn" href="mailto:gupta.skend@gmail.com">gupta.skend@gmail.com</a>
-          <a class="btn btn-ghost" href="https://linkedin.com/in/skand-gupta-007" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn btn-ghost" href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
+  <!-- ================= CLOSING CTA ================= -->
+  <section class="closing" id="contact">
+    <div class="hero-wall closing-wall" aria-hidden="true"><div class="wall-grid" id="wallGrid2"></div></div>
+    <div class="wrap closing-in reveal">
+      <h2>Let's talk.</h2>
+      <p class="lede">Hiring for software, data engineering or QA? I'd love to hear about it.</p>
+      <div class="btn-row center">
+        <a class="btn btn-primary" href="mailto:gupta.skend@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7.175q.125 0 .263-.038t.262-.112L19.6 8.25q.2-.125.3-.312t.1-.413q0-.5-.425-.75T18.7 6.8L12 11L5.3 6.8q-.45-.275-.875-.012T4 7.525q0 .25.1.438t.3.287l7.075 4.425q.125.075.263.113t.262.037"/></svg>
+          gupta.skend@gmail.com
+        </a>
+        <a class="btn" href="https://linkedin.com/in/skand-gupta-007" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
   </section>
@@ -204,7 +290,30 @@
 </main>
 
 <footer class="footer">
-  <div class="wrap">© 2026 Skand Gupta</div>
+  <div class="wrap footer-in">
+    <div>
+      <a class="brand" href="#top"><span class="brand-mark">SG</span>Skand Gupta</a>
+      <p>Software engineer building tested, deployed web apps and data pipelines. Based in Germany.</p>
+    </div>
+    <div>
+      <h4>Projects</h4>
+      <a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Cooky</a>
+      <a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">CurtainCall</a>
+      <a href="#projects">All projects</a>
+    </div>
+    <div>
+      <h4>Profile</h4>
+      <a href="cv.html">CV</a>
+      <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/skand-gupta-007" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:gupta.skend@gmail.com">Email</a>
+      <a href="tel:+4917655574243">+49 176 55574243</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">© 2026 Skand Gupta</div>
 </footer>
 
 <script src="script.js"></script>
