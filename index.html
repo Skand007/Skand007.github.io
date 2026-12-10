@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skand Gupta | Portfolio</title>
-<meta name="description" content="Skand Gupta: software engineer building tested, deployed web apps and data pipelines in Python, SQL and TypeScript/React.">
+<title>Skand Gupta | Data Engineer · Data Analyst · QA Engineer</title>
+<meta name="description" content="Skand Gupta: data engineer, data analyst and QA engineer in Magdeburg, Germany. Python, SQL, data pipelines and tested web apps.">
 <meta name="theme-color" content="#07070a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="home">
 
 <!-- custom cursor: script.js turns it on only for mouse users -->
 <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
@@ -21,14 +21,16 @@
   <div class="wrap nav-in">
     <a class="brand" href="#top"><span class="brand-mark">SG</span>Skand Gupta</a>
     <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="cv.html">CV</a>
+      <a href="#about"><span class="en">About</span><span class="de">Über mich</span></a>
+      <a href="#thesis"><span class="en">Thesis</span><span class="de">Masterarbeit</span></a>
+      <a href="#projects"><span class="en">Projects</span><span class="de">Projekte</span></a>
+      <a href="#experience"><span class="en">Experience</span><span class="de">Erfahrung</span></a>
+      <a href="#certificates"><span class="en">Certificates</span><span class="de">Zertifikate</span></a>
     </nav>
+    <button type="button" class="lang-btn" id="langBtn" aria-label="Switch language / Sprache wechseln"><b data-l="en">EN</b><b data-l="de">DE</b></button>
     <a class="btn btn-primary btn-small" href="#contact">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7.175q.125 0 .263-.038t.262-.112L19.6 8.250q.2-.125.3-.312t.1-.413q0-.5-.425-.75T18.7 6.8L12 11L5.3 6.8q-.45-.275-.875-.012T4 7.525q0 .25.1.438t.3.287l7.075 4.425q.125.075.263.113t.262.037"/></svg>
-      Get in touch
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7.175q.125 0 .263-.038t.262-.112L19.6 8.25q.2-.125.3-.312t.1-.413q0-.5-.425-.75T18.7 6.8L12 11L5.3 6.8q-.45-.275-.875-.012T4 7.525q0 .25.1.438t.3.287l7.075 4.425q.125.075.263.113t.262.037"/></svg>
+      <span class="en">Get in touch</span><span class="de">Kontakt</span>
     </a>
   </div>
 </header>
@@ -42,27 +44,40 @@
 
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <a class="chip-badge" href="#contact"><b>Open to work</b><span>Full-time roles in software, data &amp; QA across Germany</span></a>
-        <h1>Data in.<br><em>Apps out.</em></h1>
-        <p class="lede">I build tested, deployed web applications and data pipelines in Python, SQL and TypeScript/React, from the database to the interface.</p>
+        <a class="chip-badge" href="#contact">
+          <b><span class="en">Available now</span><span class="de">Ab sofort verfügbar</span></b>
+          <span class="en">Magdeburg · open to relocating across Germany &amp; the EU</span>
+          <span class="de">Magdeburg · offen für einen Umzug in Deutschland &amp; der EU</span>
+        </a>
+        <h1>
+          <span class="en">Hi, I'm Skand.</span><span class="de">Hallo, ich bin Skand.</span><br>
+          <em class="role"><span id="roleText">Data Engineer</span><span class="caret" aria-hidden="true"></span></em>
+        </h1>
+        <p class="lede en">I build data pipelines, analyses and tested web apps in Python, SQL and TypeScript, from the database to the dashboard.</p>
+        <p class="lede de">Ich baue Datenpipelines, Analysen und getestete Web-Apps mit Python, SQL und TypeScript, von der Datenbank bis zum Dashboard.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="#projects">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 15.2V5q0-.425.288-.712T12 4t.713.288T13 5v10.2l3.9-3.9q.275-.275.7-.275t.7.275t.275.7t-.275.7l-5.6 5.6q-.15.15-.325.213T12 18.6t-.375-.062t-.325-.213l-5.6-5.6q-.275-.275-.275-.7t.275-.7t.7-.275t.7.275z"/></svg>
-            See my projects
+            <span class="en">See my projects</span><span class="de">Projekte ansehen</span>
           </a>
-          <a class="btn" href="cv.html">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 18h8v-2H8zm0-4h8v-2H8zm-2 8q-.825 0-1.412-.587T4 20V4q0-.825.588-1.412T6 2h8l6 6v12q0 .825-.587 1.413T18 22zm7-13h5l-5-5z"/></svg>
-            View my CV
+          <a class="btn" href="cv.pdf" download="Skand_Gupta_CV.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 15.575q-.2 0-.375-.062T11.3 15.3l-3.6-3.6q-.3-.3-.288-.7t.288-.7q.3-.3.713-.312t.712.287L11 12.15V5q0-.425.288-.712T12 4t.713.288T13 5v7.15l1.875-1.875q.3-.3.713-.288t.712.313q.275.3.288.7t-.288.7l-3.6 3.6q-.15.15-.325.213t-.375.062M6 20q-.825 0-1.412-.587T4 18v-2q0-.425.288-.712T5 15t.713.288T6 16v2h12v-2q0-.425.288-.712T19 15t.713.288T20 16v2q0 .825-.587 1.413T18 20z"/></svg>
+            <span class="en">Download CV</span><span class="de">Lebenslauf (PDF)</span>
           </a>
         </div>
-        <p class="hero-meta">M.Sc. Data &amp; Knowledge Engineering · OVGU Magdeburg · <a href="https://github.com/Skand007" target="_blank" rel="noopener">Code on GitHub</a></p>
+        <p class="hero-meta">
+          <span class="en">M.Sc. Data &amp; Knowledge Engineering · OVGU Magdeburg · Thesis at KIT</span>
+          <span class="de">M.Sc. Data &amp; Knowledge Engineering · OVGU Magdeburg · Masterarbeit am KIT</span>
+          · <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub</a>
+        </p>
       </div>
 
       <!-- the "player": shows one project at a time, like a song -->
       <div class="hero-side">
         <div class="player" id="player">
-          <p class="player-from">Showing from <b>Featured projects</b></p>
+          <p class="player-from"><span class="en">Showing from <b>Featured projects</b></span><span class="de">Gerade zu sehen: <b>Projekte</b></span></p>
           <div class="player-art" id="playerArt">
+            <img class="art-img" id="artImg" src="images/projects/cooky-1.jpg" alt="" onerror="this.style.display='none'">
             <span class="art-letter" id="artLetter">C</span>
             <span class="art-label" id="artLabel">Full-stack · Live</span>
           </div>
@@ -71,13 +86,13 @@
               <p class="player-title" id="playerTitle">Cooky</p>
               <p class="player-sub" id="playerSub">Kitchen inventory &amp; recipe recommender</p>
             </div>
-            <a class="round-btn" id="playerLink" href="https://cooky-beta.vercel.app" target="_blank" rel="noopener" aria-label="Open project">
+            <a class="round-btn" id="playerLink" href="project.html?p=cooky" aria-label="Open project">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 21q-.825 0-1.412-.587T3 19V5q0-.825.588-1.412T5 3h6q.425 0 .713.288T12 4t-.288.713T11 5H5v14h14v-6q0-.425.288-.712T20 12t.713.288T21 13v6q0 .825-.587 1.413T19 21zM19 6.4L10.4 15q-.275.275-.7.275T9 15t-.275-.7t.275-.7L17.6 5H15q-.425 0-.712-.288T14 4t.288-.712T15 3h5q.425 0 .713.288T21 4v5q0 .425-.288.713T20 10t-.712-.288T19 9z"/></svg>
             </a>
           </div>
           <div class="player-seek">
             <div class="track"><div class="fill" id="playerFill"></div></div>
-            <div class="times"><span id="playerStack">FastAPI · React · PostgreSQL</span></div>
+            <div class="times"><span id="playerStack">FastAPI · React · TypeScript · PostgreSQL</span></div>
           </div>
           <div class="player-ctl">
             <button type="button" id="prevBtn" aria-label="Previous project">
@@ -88,16 +103,16 @@
               <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 17.175V6.825q0-.425.3-.713t.7-.287q.125 0 .263.037t.262.113l8.15 5.175q.225.15.338.375t.112.475t-.112.475t-.338.375l-8.15 5.175q-.125.075-.262.113T9 18.175q-.4 0-.7-.288t-.3-.712"/></svg>
             </button>
             <button type="button" id="nextBtn" aria-label="Next project">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2.5 16.125v-8.25q0-.45.3-.725t.7-.275q.125 0 .275.025t.275.125l6.2 4.15q.225.15.338.363T10.7 12t-.112.463t-.338.362l-6.2 4.150q-.125.1-.275.125t-.275.025q-.4 0-.7-.275t-.3-.725m10 0v-8.25q0-.45.3-.725t.7-.275q.125 0 .275.025t.275.125l6.2 4.15q.225.15.338.363T20.7 12t-.112.463t-.338.362l-6.2 4.15q-.125.1-.275.125t-.275.025q-.4 0-.7-.275t-.3-.725"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2.5 16.125v-8.25q0-.45.3-.725t.7-.275q.125 0 .275.025t.275.125l6.2 4.15q.225.15.338.363T10.7 12t-.112.463t-.338.362l-6.2 4.15q-.125.1-.275.125t-.275.025q-.4 0-.7-.275t-.3-.725m10 0v-8.25q0-.45.3-.725t.7-.275q.125 0 .275.025t.275.125l6.2 4.15q.225.15.338.363T20.7 12t-.112.463t-.338.362l-6.2 4.15q-.125.1-.275.125t-.275.025q-.4 0-.7-.275t-.3-.725"/></svg>
             </button>
           </div>
           <div class="player-dock">
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#skills">Skills</a>
+            <a href="#projects"><span class="en">Projects</span><span class="de">Projekte</span></a>
+            <a href="#thesis"><span class="en">Thesis</span><span class="de">Arbeit</span></a>
+            <a href="#contact"><span class="en">Contact</span><span class="de">Kontakt</span></a>
           </div>
         </div>
-        <p class="player-note">The page takes its colours from each project. Try the next one.</p>
+        <p class="player-note"><span class="en">The page takes its colours from each project. Try the next one.</span><span class="de">Die Seite übernimmt die Farben jedes Projekts. Einfach das nächste ausprobieren.</span></p>
       </div>
     </div>
   </section>
@@ -106,28 +121,107 @@
   <div class="strip">
     <ul class="wrap">
       <li><b>Python</b> &amp; SQL</li>
-      <li><b>FastAPI</b> · Django</li>
-      <li><b>React</b> · TypeScript</li>
-      <li><b>PostgreSQL</b></li>
-      <li><b>GitHub Actions</b> CI</li>
+      <li><b>PostgreSQL</b> · MySQL</li>
+      <li><b>Pandas</b> · scikit-learn</li>
+      <li><b>pytest</b> · CI/CD</li>
+      <li><b>FastAPI</b> · React</li>
     </ul>
   </div>
 
-  <!-- ================= ABOUT (karaoke lines) ================= -->
+  <!-- ================= ABOUT ================= -->
   <section class="section" id="about">
-    <div class="wrap chapter">
-      <p class="karaoke" id="karaoke">
-        <span class="kl">Python and SQL at the core,</span>
-        <span class="kl">APIs behind a React front end,</span>
-        <span class="kl">tests in CI before it ships,</span>
-        <span class="kl">and live for anyone to click.</span>
+    <div class="wrap">
+      <p class="karaoke en">
+        <span class="kl">Pipelines that move the data,</span>
+        <span class="kl">analysis that explains it,</span>
+        <span class="kl">tests that keep it honest,</span>
+        <span class="kl">and apps that put it to work.</span>
       </p>
-      <div class="chapter-copy reveal">
-        <p class="eyebrow">About</p>
-        <h2>Software that ships.</h2>
-        <p>I'm a software engineer finishing an M.Sc. in Data and Knowledge Engineering at OVGU Magdeburg. Before that I worked in DevOps, backend automation and API integration at TCS, Juspay and HCL, and most recently built research data workflows at UKSH Kiel.</p>
-        <ul class="pills"><li>Germany</li><li>English C2</li><li>German A2</li></ul>
+      <p class="karaoke de">
+        <span class="kl">Pipelines, die Daten bewegen,</span>
+        <span class="kl">Analysen, die sie erklären,</span>
+        <span class="kl">Tests, die sie ehrlich halten,</span>
+        <span class="kl">und Apps, die sie nutzbar machen.</span>
+      </p>
+
+      <div class="about-grid">
+        <div class="photo reveal">
+          <img src="images/me.jpg" alt="Skand Gupta" onerror="this.remove()">
+          <span class="photo-fallback" aria-hidden="true">SG</span>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span class="en">About</span><span class="de">Über mich</span></p>
+          <h2><span class="en">Data, code <em>and quality.</em></span><span class="de">Daten, Code <em>und Qualität.</em></span></h2>
+          <p class="en">I'm finishing my M.Sc. in Data and Knowledge Engineering at OVGU Magdeburg and writing my thesis at the Karlsruhe Institute of Technology (KIT). Before that I spent more than two years in industry across DevOps, API integration and backend automation at TCS, Juspay and HCL, and built research data workflows at UKSH Kiel.</p>
+          <p class="de">Ich schließe meinen M.Sc. in Data and Knowledge Engineering an der OVGU Magdeburg ab und schreibe meine Masterarbeit am Karlsruher Institut für Technologie (KIT). Davor habe ich über zwei Jahre in der Industrie gearbeitet, in DevOps, API-Integration und Backend-Automatisierung bei TCS, Juspay und HCL, und habe Forschungs-Workflows für Daten am UKSH Kiel gebaut.</p>
+          <p class="en">I like work where data, code and quality meet: clean pipelines, clear numbers and software that is tested before it ships.</p>
+          <p class="de">Mir gefällt Arbeit, bei der Daten, Code und Qualität zusammenkommen: saubere Pipelines, klare Zahlen und Software, die vor dem Release getestet ist.</p>
+          <ul class="pills">
+            <li>Magdeburg</li>
+            <li><span class="en">English C2</span><span class="de">Englisch C2</span></li>
+            <li><span class="en">German A2, learning B1</span><span class="de">Deutsch A2, lerne B1</span></li>
+          </ul>
+        </div>
+
+        <aside class="now-card reveal">
+          <p class="now-head"><span class="pulse" aria-hidden="true"></span><span class="en">Now</span><span class="de">Gerade</span></p>
+          <ul>
+            <li class="en">Writing my M.Sc. thesis at KIT (IPEK), submission around March 2027</li>
+            <li class="de">Ich schreibe meine Masterarbeit am KIT (IPEK), Abgabe etwa im März 2027</li>
+            <li class="en">Looking for full-time roles: available immediately</li>
+            <li class="de">Auf der Suche nach einer Vollzeitstelle: ab sofort verfügbar</li>
+            <li class="en">Building side projects and improving Cooky and CurtainCall</li>
+            <li class="de">Ich arbeite an Nebenprojekten und verbessere Cooky und CurtainCall</li>
+            <li class="en">Learning German towards B1</li>
+            <li class="de">Ich lerne Deutsch auf B1-Niveau</li>
+          </ul>
+          <p class="now-date"><span class="en">Updated December 2026</span><span class="de">Stand: Dezember 2026</span></p>
+        </aside>
       </div>
+    </div>
+  </section>
+
+  <!-- ================= THESIS ================= -->
+  <section class="section section-top-tight" id="thesis">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="en">Master's thesis</span><span class="de">Masterarbeit</span></p>
+        <h2><span class="en">Validation environments, <em>made traceable.</em></span><span class="de">Validierungsumgebungen, <em>nachvollziehbar gemacht.</em></span></h2>
+      </div>
+
+      <article class="thesis reveal">
+        <div class="thesis-top">
+          <span class="tag tag-live"><span class="en">In progress · submission ~March 2027</span><span class="de">In Arbeit · Abgabe ca. März 2027</span></span>
+          <span class="tag">KIT · IPEK</span>
+          <span class="tag">OVGU Magdeburg</span>
+        </div>
+        <h3 class="thesis-title">Application and Evaluation of Model-Based Activities for the Synthesis of Validation Environments, Exemplified for a Passenger Car Brake</h3>
+        <p class="thesis-where"><span class="en">Karlsruhe Institute of Technology (KIT) · IPEK – Institute of Product Engineering</span><span class="de">Karlsruher Institut für Technologie (KIT) · IPEK – Institut für Produktentwicklung</span></p>
+
+        <div class="thesis-grid">
+          <div>
+            <p class="en">A validation environment is the physical, virtual or mixed setup needed to test a system. My thesis makes developing these environments more efficient, structured and traceable, so it is clear how an environment must change when requirements or system configurations change, and so environments can be reused for new test scenarios and future product generations.</p>
+            <p class="de">Eine Validierungsumgebung ist der physische, virtuelle oder gemischte Aufbau, der nötig ist, um ein System zu testen. Meine Arbeit macht die Entwicklung solcher Umgebungen effizienter, strukturierter und nachvollziehbarer. So wird klar, wie sich eine Umgebung ändern muss, wenn sich Anforderungen oder Systemkonfigurationen ändern, und Umgebungen lassen sich für neue Testszenarien und künftige Produktgenerationen wiederverwenden.</p>
+            <blockquote>
+              <span class="en">How can a suitable validation environment be synthesized in an efficient and traceable manner to support adaptability when system requirements or configurations change?</span>
+              <span class="de">Wie lässt sich eine passende Validierungsumgebung effizient und nachvollziehbar synthetisieren, damit sie anpassbar bleibt, wenn sich Anforderungen oder Konfigurationen ändern?</span>
+            </blockquote>
+          </div>
+          <div>
+            <p class="mini-head"><span class="en">What it delivers</span><span class="de">Ergebnisse</span></p>
+            <ol class="deliverables">
+              <li class="en">A validation environment concept built with a model-based approach that links requirements, validation objectives and environment elements</li>
+              <li class="de">Ein Konzept für eine Validierungsumgebung, modellbasiert erstellt, das Anforderungen, Validierungsziele und Umgebungselemente verknüpft</li>
+              <li class="en">A structured comparison with an existing real validation environment</li>
+              <li class="de">Ein strukturierter Vergleich mit einer bestehenden realen Validierungsumgebung</li>
+              <li class="en">An evaluation of the approach's applicability, strengths and limitations</li>
+              <li class="de">Eine Bewertung von Anwendbarkeit, Stärken und Grenzen des Ansatzes</li>
+            </ol>
+            <ul class="chips chips-dark"><li>Cameo Systems Modeler</li><li>SysML v2</li><li>MBSE</li><li>Miro</li></ul>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -135,43 +229,77 @@
   <section class="section" id="projects">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Projects</p>
-        <h2>Built, tested, <em>deployed.</em></h2>
-        <p class="lede">Each one runs in production with tests in CI. Scroll sideways for more.</p>
+        <p class="eyebrow"><span class="en">Projects</span><span class="de">Projekte</span></p>
+        <h2><span class="en">Built, tested, <em>deployed.</em></span><span class="de">Gebaut, getestet, <em>live.</em></span></h2>
+        <p class="lede en">Open a project for the full story and screenshots. Scroll sideways for more.</p>
+        <p class="lede de">Ein Projekt öffnen für die ganze Geschichte und Screenshots. Seitlich scrollen für mehr.</p>
       </div>
     </div>
     <div class="gallery" id="gallery">
       <figure class="shot reveal" style="--a:#3f8f4e; --b:#d9a441;">
-        <div class="screen">
+        <a class="screen" href="project.html?p=cooky">
           <div class="screen-bar"><i></i><i></i><i></i><span>cooky-beta.vercel.app</span></div>
           <div class="screen-body">
+            <img class="screen-img" src="images/projects/cooky-1.jpg" alt="Cooky screenshot" onerror="this.remove()">
             <span class="screen-letter">C</span>
             <p class="screen-name">Cooky</p>
             <ul class="chips"><li>FastAPI</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>JWT</li></ul>
-            <p class="screen-stat"><b>67</b> automated tests · pytest + Vitest</p>
+            <p class="screen-stat"><b>67</b> <span class="en">automated tests · pytest + Vitest</span><span class="de">automatisierte Tests · pytest + Vitest</span></p>
           </div>
-        </div>
+        </a>
         <figcaption>
           <b>Cooky</b>
-          <span>Kitchen stock with expiry dates, recipes ranked by what you have, Spoonacular API and a Gemini assistant.</span>
-          <span class="links"><a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a></span>
+          <span class="en">Kitchen stock with expiry dates, recipes ranked by what you have, and a Gemini assistant grounded in live inventory.</span>
+          <span class="de">Vorräte mit Ablaufdatum, Rezepte nach vorhandenen Zutaten sortiert und ein Gemini-Assistent mit Zugriff auf den aktuellen Bestand.</span>
+          <span class="links">
+            <a href="project.html?p=cooky"><span class="en">Case study →</span><span class="de">Fallstudie →</span></a>
+            <a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Live ↗</a>
+            <a href="https://github.com/Skand007/Cooky" target="_blank" rel="noopener">GitHub ↗</a>
+          </span>
         </figcaption>
       </figure>
 
       <figure class="shot reveal" style="--a:#a3243b; --b:#e0a43a;">
-        <div class="screen">
-          <div class="screen-bar"><i></i><i></i><i></i><span>curtaincall.onrender.com</span></div>
+        <a class="screen" href="project.html?p=curtaincall">
+          <div class="screen-bar"><i></i><i></i><i></i><span>curtaincall-ybpj.onrender.com</span></div>
           <div class="screen-body">
+            <img class="screen-img" src="images/projects/curtaincall-1.jpg" alt="CurtainCall screenshot" onerror="this.remove()">
             <span class="screen-letter">C</span>
             <p class="screen-name">CurtainCall</p>
             <ul class="chips"><li>Django</li><li>HTMX</li><li>PostgreSQL</li><li>REST</li><li>GraphQL</li></ul>
-            <p class="screen-stat"><b>TMDB</b> + <b>AniList</b> APIs</p>
+            <p class="screen-stat"><b>TMDB</b> + <b>AniList</b> + <b>MyAnimeList</b></p>
           </div>
-        </div>
+        </a>
         <figcaption>
           <b>CurtainCall</b>
-          <span>One library for films, series and anime, with a fuzzy-matching CSV import that routes unclear titles to review.</span>
-          <span class="links"><a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub ↗</a></span>
+          <span class="en">One library for films, series and anime, with a fuzzy-matching CSV import that routes unclear titles to review.</span>
+          <span class="de">Eine Bibliothek für Filme, Serien und Anime, mit CSV-Import und Fuzzy-Matching, der unklare Titel zur Prüfung weiterleitet.</span>
+          <span class="links">
+            <a href="project.html?p=curtaincall"><span class="en">Case study →</span><span class="de">Fallstudie →</span></a>
+            <a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+            <a href="https://github.com/Skand007/CurtainCall" target="_blank" rel="noopener">GitHub ↗</a>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="shot reveal" style="--a:#7a2f9e; --b:#ff3d81;">
+        <a class="screen" href="project.html?p=ott">
+          <div class="screen-bar"><i></i><i></i><i></i><span>ibm-hack-challenge / ott</span></div>
+          <div class="screen-body">
+            <img class="screen-img" src="images/projects/ott-1.jpg" alt="OTT analysis screenshot" onerror="this.remove()">
+            <span class="screen-letter">5th</span>
+            <p class="screen-name"><span class="en">OTT Platform Analysis</span><span class="de">OTT-Plattform-Analyse</span></p>
+            <ul class="chips"><li>IBM Watson</li><li>JavaScript</li><li>HTML/CSS</li><li>Dashboards</li></ul>
+            <p class="screen-stat"><span class="en"><b>5th</b> in the region · solo entry</span><span class="de"><b>5. Platz</b> in der Region · allein angetreten</span></p>
+          </div>
+        </a>
+        <figcaption>
+          <b>IBM Hack Challenge</b>
+          <span class="en">A data-visualisation tool for tens of GB of Netflix, Prime Video, HBO Max, Hulu and Peacock data.</span>
+          <span class="de">Ein Visualisierungstool für Dutzende GB an Daten von Netflix, Prime Video, HBO Max, Hulu und Peacock.</span>
+          <span class="links">
+            <a href="project.html?p=ott"><span class="en">Case study →</span><span class="de">Fallstudie →</span></a>
+          </span>
         </figcaption>
       </figure>
 
@@ -180,30 +308,15 @@
           <div class="screen-bar"><i></i><i></i><i></i><span>msc-project / b-plus-tree</span></div>
           <div class="screen-body">
             <span class="screen-letter">B+</span>
-            <p class="screen-name">B+ Tree Compression</p>
+            <p class="screen-name"><span class="en">B+ Tree Compression</span><span class="de">B+-Baum-Kompression</span></p>
             <ul class="chips"><li>C++</li><li>Delta</li><li>RLE</li><li>LZ4</li></ul>
-            <p class="screen-stat"><b>Storage</b> vs <b>lookup latency</b></p>
+            <p class="screen-stat"><span class="en"><b>Storage</b> vs <b>lookup latency</b></span><span class="de"><b>Speicher</b> vs. <b>Zugriffszeit</b></span></p>
           </div>
         </div>
         <figcaption>
-          <b>B+ Tree Compression</b>
-          <span>M.Sc. project: Delta, RLE and LZ4 compression for B+ tree nodes, benchmarked for space and speed.</span>
-        </figcaption>
-      </figure>
-
-      <figure class="shot reveal" style="--a:#7a2f9e; --b:#ff3d81;">
-        <div class="screen">
-          <div class="screen-bar"><i></i><i></i><i></i><span>ibm-hack / ott-analysis</span></div>
-          <div class="screen-body">
-            <span class="screen-letter">O</span>
-            <p class="screen-name">OTT Platform Analysis</p>
-            <ul class="chips"><li>JavaScript</li><li>HTML/CSS</li><li>Dashboards</li></ul>
-            <p class="screen-stat"><b>IBM</b> Hack Challenge</p>
-          </div>
-        </div>
-        <figcaption>
-          <b>OTT Platform Analysis</b>
-          <span>Analytics web platform with data pipelines and interactive dashboards for streaming data.</span>
+          <b><span class="en">M.Sc. research project</span><span class="de">M.Sc.-Forschungsprojekt</span></b>
+          <span class="en">Delta, RLE and LZ4 compression for B+ tree nodes, benchmarked for storage savings against lookup latency.</span>
+          <span class="de">Delta-, RLE- und LZ4-Kompression für B+-Baum-Knoten, gemessen an Speicherersparnis gegenüber Zugriffszeit.</span>
         </figcaption>
       </figure>
     </div>
@@ -213,23 +326,24 @@
   <section class="section section-tight" id="skills">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Skills</p>
-        <h2>What I work with.</h2>
+        <p class="eyebrow"><span class="en">Skills</span><span class="de">Kenntnisse</span></p>
+        <h2><span class="en">What I work with.</span><span class="de">Womit ich arbeite.</span></h2>
       </div>
       <ul class="feature-chips reveal">
         <li><b>Python</b> Pandas, NumPy</li>
         <li><b>SQL</b> PostgreSQL, MySQL</li>
-        <li><b>TypeScript</b> &amp; JavaScript</li>
-        <li><b>FastAPI</b> &amp; Django</li>
-        <li><b>React</b> &amp; HTMX</li>
-        <li><b>REST</b> &amp; GraphQL APIs</li>
-        <li><b>JWT</b> authentication</li>
+        <li><b>scikit-learn</b></li>
+        <li><b>ETL</b> <span class="en">&amp; data modelling</span><span class="de">&amp; Datenmodellierung</span></li>
+        <li><b><span class="en">Data-quality</span><span class="de">Datenqualitäts-</span></b> <span class="en">checks</span><span class="de">prüfungen</span></li>
         <li><b>pytest</b> &amp; Vitest</li>
-        <li><b>Postman</b> API testing</li>
+        <li><b>Postman</b> <span class="en">API testing</span><span class="de">API-Tests</span></li>
         <li><b>GitHub Actions</b> CI/CD</li>
-        <li><b>Git</b> branches &amp; pull requests</li>
+        <li><b>Git</b> <span class="en">branches &amp; pull requests</span><span class="de">Branches &amp; Pull Requests</span></li>
+        <li><b>REST</b> &amp; GraphQL APIs</li>
+        <li><b>FastAPI</b> &amp; Django</li>
+        <li><b>React</b> &amp; TypeScript</li>
         <li><b>Linux</b> &amp; Bash</li>
-        <li><b>Data-quality</b> checks</li>
+        <li><b>Cameo</b> &amp; SysML v2</li>
         <li><b>C++</b></li>
       </ul>
     </div>
@@ -239,34 +353,101 @@
   <section class="section" id="experience">
     <div class="wrap narrow">
       <div class="section-head reveal">
-        <p class="eyebrow">Experience</p>
-        <h2>Where I've worked.</h2>
+        <p class="eyebrow"><span class="en">Experience</span><span class="de">Erfahrung</span></p>
+        <h2><span class="en">Where I've worked.</span><span class="de">Wo ich gearbeitet habe.</span></h2>
       </div>
       <div class="faq reveal">
         <details open>
-          <summary><span>Research Assistant · <i>UKSH Kiel</i></span><small>Oct 2025 – Jan 2026</small></summary>
-          <p>Built data-processing workflows and GUI-integrated scripts for research pipelines, turning researchers' requirements into reproducible, documented software.</p>
+          <summary>
+            <span class="logo">UK<img src="images/logos/uksh.png" alt="" onerror="this.remove()"></span>
+            <span class="role-name"><span class="en">Research Assistant</span><span class="de">Wissenschaftliche Hilfskraft</span> · <i>UKSH Kiel</i></span>
+            <small>Oct 2025 – Jan 2026</small>
+          </summary>
+          <p class="en">Built data-processing workflows and GUI-integrated scripts for research pipelines, turning researchers' requirements into reproducible, documented software.</p>
+          <p class="de">Datenverarbeitungs-Workflows und Skripte mit GUI für Forschungspipelines gebaut und Anforderungen von Forschenden in reproduzierbare, dokumentierte Software umgesetzt.</p>
         </details>
         <details>
-          <summary><span>Graduate Tutor · <i>OVGU Magdeburg</i></span><small>Sep – Oct 2024</small></summary>
-          <p>Taught programming tutorials and prepared learning materials on algorithms and software engineering.</p>
+          <summary>
+            <span class="logo">OV<img src="images/logos/ovgu.png" alt="" onerror="this.remove()"></span>
+            <span class="role-name"><span class="en">Graduate Tutor</span><span class="de">Tutor</span> · <i>OVGU Magdeburg</i></span>
+            <small>Sep – Oct 2024</small>
+          </summary>
+          <p class="en">Taught programming tutorials and prepared learning materials on algorithms and software engineering.</p>
+          <p class="de">Programmier-Tutorien gehalten und Lernmaterial zu Algorithmen und Softwaretechnik erstellt.</p>
         </details>
         <details>
-          <summary><span>Graduate Engineer Trainee · <i>HCL Technologies</i></span><small>Aug 2022 – Sep 2023</small></summary>
-          <p>Built automation scripts and backend components in Python and Shell, and set up logging and monitoring workflows, with all changes managed in Git.</p>
+          <summary>
+            <span class="logo">HCL<img src="images/logos/hcl.png" alt="" onerror="this.remove()"></span>
+            <span class="role-name">Graduate Engineer Trainee · <i>HCL Technologies</i></span>
+            <small>Aug 2022 – Sep 2023</small>
+          </summary>
+          <p class="en">Built automation scripts and backend components in Python and Shell, and set up logging and monitoring workflows, with all changes managed in Git.</p>
+          <p class="de">Automatisierungsskripte und Backend-Komponenten in Python und Shell gebaut und Logging- und Monitoring-Workflows eingerichtet, alle Änderungen mit Git verwaltet.</p>
         </details>
         <details>
-          <summary><span>Product Solutions Engineer Intern · <i>Juspay</i></span><small>Dec 2021 – Jul 2022</small></summary>
-          <p>Debugged merchant API integrations during onboarding with Postman, log analysis and SQL, and shipped fixes through pull requests with code review.</p>
+          <summary>
+            <span class="logo">JP<img src="images/logos/juspay.png" alt="" onerror="this.remove()"></span>
+            <span class="role-name">Product Solutions Engineer Intern · <i>Juspay</i></span>
+            <small>Dec 2021 – Jul 2022</small>
+          </summary>
+          <p class="en">Debugged merchant API integrations during onboarding with Postman, log analysis and SQL, and shipped fixes through pull requests with code review.</p>
+          <p class="de">API-Integrationen von Händlern beim Onboarding mit Postman, Log-Analyse und SQL debuggt und Fixes über Pull Requests mit Code-Review ausgeliefert.</p>
         </details>
         <details>
-          <summary><span>DevOps Intern · <i>Tata Consultancy Services</i></span><small>Jun – Nov 2021</small></summary>
-          <p>Developed CI/CD workflows and automated deployment pipelines, and maintained repositories and documentation for cross-functional teams.</p>
+          <summary>
+            <span class="logo">TCS<img src="images/logos/tcs.png" alt="" onerror="this.remove()"></span>
+            <span class="role-name">DevOps Intern · <i>Tata Consultancy Services</i></span>
+            <small>Jun – Nov 2021</small>
+          </summary>
+          <p class="en">Developed CI/CD workflows and automated deployment pipelines, and maintained repositories and documentation for cross-functional teams.</p>
+          <p class="de">CI/CD-Workflows und automatisierte Deployment-Pipelines entwickelt sowie Repositories und Dokumentation für teamübergreifende Projekte gepflegt.</p>
         </details>
         <details>
-          <summary><span>Education · <i>M.Sc. OVGU, B.Tech. SKIT Jaipur</i></span><small>2018 – present</small></summary>
-          <p>M.Sc. Data and Knowledge Engineering, Otto-von-Guericke-Universität Magdeburg (Oct 2023 – present). B.Tech. Information Technology, Swami Keshwanand Institute of Technology, Jaipur (2018 – 2022).</p>
+          <summary>
+            <span class="logo">🎓<img src="images/logos/ovgu.png" alt="" onerror="this.remove()"></span>
+            <span class="role-name"><span class="en">Education</span><span class="de">Ausbildung</span> · <i>M.Sc. OVGU · B.Tech. SKIT Jaipur</i></span>
+            <small>2018 – <span class="en">present</span><span class="de">heute</span></small>
+          </summary>
+          <p class="en">M.Sc. Data and Knowledge Engineering, Otto-von-Guericke-Universität Magdeburg (Oct 2023 – present), thesis at KIT. B.Tech. Information Technology, Swami Keshwanand Institute of Technology, Jaipur (2018 – 2022).</p>
+          <p class="de">M.Sc. Data and Knowledge Engineering, Otto-von-Guericke-Universität Magdeburg (seit Okt. 2023), Masterarbeit am KIT. B.Tech. Informationstechnik, Swami Keshwanand Institute of Technology, Jaipur (2018 – 2022).</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATES ================= -->
+  <section class="section section-top-tight" id="certificates">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="en">Certificates</span><span class="de">Zertifikate</span></p>
+        <h2><span class="en">Certified, <em>still learning.</em></span><span class="de">Zertifiziert, <em>und lerne weiter.</em></span></h2>
+      </div>
+      <div class="certs">
+        <a class="cert reveal" href="certs/linux-foundation.pdf" target="_blank" rel="noopener" style="--a:#1f6fb5;">
+          <span class="cert-img"><img src="images/certs/linux-foundation.jpg" alt="" onerror="this.remove()"><b>LF</b></span>
+          <span class="cert-text"><b>Introduction to Linux</b><small>The Linux Foundation</small></span>
+          <span class="cert-go"><span class="en">View ↗</span><span class="de">Ansehen ↗</span></span>
+        </a>
+        <a class="cert reveal" href="certs/colorado.pdf" target="_blank" rel="noopener" style="--a:#c2453a;">
+          <span class="cert-img"><img src="images/certs/colorado.jpg" alt="" onerror="this.remove()"><b>CU</b></span>
+          <span class="cert-text"><b>Linux Server Management and Security</b><small>University of Colorado</small></span>
+          <span class="cert-go"><span class="en">View ↗</span><span class="de">Ansehen ↗</span></span>
+        </a>
+        <a class="cert reveal" href="certs/michigan.pdf" target="_blank" rel="noopener" style="--a:#d9a441;">
+          <span class="cert-img"><img src="images/certs/michigan.jpg" alt="" onerror="this.remove()"><b>UM</b></span>
+          <span class="cert-text"><b>Programming for Everybody (Python)</b><small>University of Michigan</small></span>
+          <span class="cert-go"><span class="en">View ↗</span><span class="de">Ansehen ↗</span></span>
+        </a>
+        <a class="cert reveal" href="certs/ucsc.pdf" target="_blank" rel="noopener" style="--a:#3f8f4e;">
+          <span class="cert-img"><img src="images/certs/ucsc.jpg" alt="" onerror="this.remove()"><b>UCSC</b></span>
+          <span class="cert-text"><b>C++ for C Programmers</b><small>UC Santa Cruz</small></span>
+          <span class="cert-go"><span class="en">View ↗</span><span class="de">Ansehen ↗</span></span>
+        </a>
+        <a class="cert reveal" href="certs/ucdavis.pdf" target="_blank" rel="noopener" style="--a:#7a2f9e;">
+          <span class="cert-img"><img src="images/certs/ucdavis.jpg" alt="" onerror="this.remove()"><b>UCD</b></span>
+          <span class="cert-text"><b>Introduction to Web Development</b><small>UC Davis</small></span>
+          <span class="cert-go"><span class="en">View ↗</span><span class="de">Ansehen ↗</span></span>
+        </a>
       </div>
     </div>
   </section>
@@ -275,13 +456,15 @@
   <section class="closing" id="contact">
     <div class="hero-wall closing-wall" aria-hidden="true"><div class="wall-grid" id="wallGrid2"></div></div>
     <div class="wrap closing-in reveal">
-      <h2>Let's talk.</h2>
-      <p class="lede">Hiring for software, data engineering or QA? I'd love to hear about it.</p>
+      <h2><span class="en">Let's talk.</span><span class="de">Sprechen wir.</span></h2>
+      <p class="lede en">Hiring for data engineering, data analysis or QA? I'm available now and happy to relocate.</p>
+      <p class="lede de">Sie suchen jemanden für Data Engineering, Datenanalyse oder QA? Ich bin ab sofort verfügbar und gerne umzugsbereit.</p>
       <div class="btn-row center">
         <a class="btn btn-primary" href="mailto:gupta.skend@gmail.com">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7.175q.125 0 .263-.038t.262-.112L19.6 8.25q.2-.125.3-.312t.1-.413q0-.5-.425-.75T18.7 6.8L12 11L5.3 6.8q-.45-.275-.875-.012T4 7.525q0 .25.1.438t.3.287l7.075 4.425q.125.075.263.113t.262.037"/></svg>
           gupta.skend@gmail.com
         </a>
+        <a class="btn" href="tel:+4917655574243">+49 176 55574243</a>
         <a class="btn" href="https://linkedin.com/in/skand-gupta-007" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
@@ -293,24 +476,26 @@
   <div class="wrap footer-in">
     <div>
       <a class="brand" href="#top"><span class="brand-mark">SG</span>Skand Gupta</a>
-      <p>Software engineer building tested, deployed web apps and data pipelines. Based in Germany.</p>
+      <p class="en">Data engineer, data analyst and QA engineer in Magdeburg, open to relocating across Germany and the EU.</p>
+      <p class="de">Data Engineer, Datenanalyst und QA-Engineer in Magdeburg, offen für einen Umzug in Deutschland und der EU.</p>
     </div>
     <div>
-      <h4>Projects</h4>
-      <a href="https://cooky-beta.vercel.app" target="_blank" rel="noopener">Cooky</a>
-      <a href="https://curtaincall-ybpj.onrender.com" target="_blank" rel="noopener">CurtainCall</a>
-      <a href="#projects">All projects</a>
+      <h4><span class="en">Projects</span><span class="de">Projekte</span></h4>
+      <a href="project.html?p=cooky">Cooky</a>
+      <a href="project.html?p=curtaincall">CurtainCall</a>
+      <a href="project.html?p=ott">IBM Hack Challenge</a>
     </div>
     <div>
-      <h4>Profile</h4>
-      <a href="cv.html">CV</a>
+      <h4>Profil<span class="en">e</span></h4>
+      <a href="cv.pdf" download="Skand_Gupta_CV.pdf"><span class="en">CV (PDF)</span><span class="de">Lebenslauf (PDF)</span></a>
       <a href="https://github.com/Skand007" target="_blank" rel="noopener">GitHub</a>
       <a href="https://linkedin.com/in/skand-gupta-007" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <div>
-      <h4>Contact</h4>
-      <a href="mailto:gupta.skend@gmail.com">Email</a>
+      <h4><span class="en">Contact</span><span class="de">Kontakt</span></h4>
+      <a href="mailto:gupta.skend@gmail.com">gupta.skend@gmail.com</a>
       <a href="tel:+4917655574243">+49 176 55574243</a>
+      <a href="#top">Magdeburg, <span class="en">Germany</span><span class="de">Deutschland</span></a>
     </div>
   </div>
   <div class="wrap footer-base">© 2026 Skand Gupta</div>
