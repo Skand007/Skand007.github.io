@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project | Skand Gupta</title>
+<meta name="theme-color" content="#07070a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="project">
+
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="brand-mark">SG</span>Skand Gupta</a>
+    <nav class="nav-links">
+      <a href="index.html#projects"><span class="en">All projects</span><span class="de">Alle Projekte</span></a>
+      <a href="index.html#experience"><span class="en">Experience</span><span class="de">Erfahrung</span></a>
+    </nav>
+    <button type="button" class="lang-btn" id="langBtn" aria-label="Switch language / Sprache wechseln"><b data-l="en">EN</b><b data-l="de">DE</b></button>
+    <a class="btn btn-primary btn-small" href="index.html#contact"><span class="en">Get in touch</span><span class="de">Kontakt</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- everything below is filled in by script.js from the CASES data -->
+  <section class="case-hero" id="caseHero">
+    <div class="hero-light" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="back" href="index.html#projects">← <span class="en">All projects</span><span class="de">Alle Projekte</span></a>
+      <p class="eyebrow" id="caseKicker"></p>
+      <h1 id="caseName"></h1>
+      <p class="lede" id="caseTagline"></p>
+      <div class="btn-row" id="caseLinks"></div>
+      <dl class="case-facts" id="caseFacts"></dl>
+    </div>
+  </section>
+
+  <section class="section section-top-tight">
+    <div class="wrap case-body">
+      <div class="case-block reveal">
+        <p class="eyebrow"><span class="en">The problem</span><span class="de">Das Problem</span></p>
+        <p class="case-text" id="caseProblem"></p>
+      </div>
+      <div class="case-block reveal">
+        <p class="eyebrow"><span class="en">The approach</span><span class="de">Der Ansatz</span></p>
+        <ul class="case-list" id="caseApproach"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-top-tight">
+    <div class="wrap">
+      <p class="eyebrow reveal"><span class="en">Screenshots</span><span class="de">Screenshots</span></p>
+      <div class="shots-grid" id="caseShots"></div>
+      <p class="shots-empty" id="shotsEmpty" hidden><span class="en">Screenshots coming soon.</span><span class="de">Screenshots folgen bald.</span></p>
+    </div>
+  </section>
+
+  <section class="section section-top-tight">
+    <div class="wrap case-body">
+      <div class="case-block reveal">
+        <p class="eyebrow"><span class="en">What I'd do next</span><span class="de">Nächste Schritte</span></p>
+        <ul class="case-list" id="caseNext"></ul>
+      </div>
+      <div class="case-block reveal">
+        <p class="eyebrow"><span class="en">Stack</span><span class="de">Technologien</span></p>
+        <ul class="feature-chips" id="caseStack"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-top-tight">
+    <div class="wrap next-project" id="nextProject"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-base">© 2026 Skand Gupta · <a href="index.html">skand007.github.io</a></div>
+</footer>
+
+<!-- screenshot viewer -->
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+  <img id="lightboxImg" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
